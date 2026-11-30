@@ -140,4 +140,5 @@ Payments and bank details never go to the LLM.
 - Slow first run with Ollama → each new LLM decision takes a few seconds on a CPU; replays use the cache.
 
 ---
-**Team FourtySeven** · Youssef Ezzedine Belabed · Youssef Jelassi · Med Aziz Ben Mustapha · Aziz Zaied · 2026
+**Team FourtySeven** · Youssef Ezzedine Belabed · Youssef Jelassi · Med Aziz Ben Mustapha · Mohamed Aziz Zaied · 2026
+
